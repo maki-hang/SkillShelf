@@ -1,0 +1,6 @@
+{
+ "productName":"SkillShelf","version":"0.1.0","identifier":"app.skillshelf.desktop",
+ "build":{"beforeBuildCommand":"npm.cmd run web","beforeDevCommand":"npm.cmd run web","frontendDist":"../dist"},
+ "app":{"windows":[],"security":{"csp":"default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost; object-src 'none'"}},
+ "bundle":{"active":true,"targets":["nsis"],"icon":["icons/icon.ico","icons/icon.png"],"windows":{"nsis":{"languages":["SimpChinese","English"],"installMode":"currentUser"}}}
+}
